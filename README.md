@@ -6,15 +6,17 @@
 
 ## ✨ Featured project
 
-<a href="https://github.com/HomeSignalLab/qolsys-ha-protection"><img src="https://raw.githubusercontent.com/HomeSignalLab/qolsys-ha-protection/main/docs/banner.svg" alt="Qolsys + Home Assistant — local control, thoughtfully presented" width="900"></a>
+<a href="https://github.com/HomeSignalLab/qolsys-ha-protection"><img src="https://raw.githubusercontent.com/HomeSignalLab/qolsys-ha-protection/main/docs/banner.svg" alt="HomeSignal Lab — independent home automation" width="900"></a>
 
-### 🛡️ Qolsys × Home Assistant
+### 🛡️ Protection for Home Assistant
 
 A community how-to for local panel integration, with a portable **Protection** dashboard you can bring into your own Home Assistant.
 
 🔌 Pair locally &nbsp; · &nbsp; 🚪 Monitor contacts &nbsp; · &nbsp; 🔋 Read real battery telemetry &nbsp; · &nbsp; 🔐 Use native alarm controls
 
 **[Explore the project →](https://github.com/HomeSignalLab/qolsys-ha-protection)** &nbsp; · &nbsp; **[Read the wiki →](https://github.com/HomeSignalLab/qolsys-ha-protection/wiki)** &nbsp; · &nbsp; **[Import Protection →](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md)**
+
+Independent community work; not affiliated with or endorsed by the panel vendor, Home Assistant, or upstream integration authors. Product names identify compatibility only.
 
 ## 🧭 What matters here
 
