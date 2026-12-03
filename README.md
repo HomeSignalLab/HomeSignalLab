@@ -1,4 +1,4 @@
-<h1 align="center">👋 JJFMVD</h1>
+<h1 align="center">🛰️ HomeSignal Lab</h1>
 <p align="center"><strong>Thoughtful automation. Useful open source.</strong></p>
 <p align="center">🛡️ Home automation &nbsp; · &nbsp; ⚡ Local-first systems &nbsp; · &nbsp; 📱 Clear, practical interfaces</p>
 
@@ -6,7 +6,7 @@
 
 ## ✨ Featured project
 
-<a href="https://github.com/JJFMVD/qolsys-ha-protection"><img src="https://raw.githubusercontent.com/JJFMVD/qolsys-ha-protection/main/docs/banner.svg" alt="Qolsys + Home Assistant — local control, thoughtfully presented" width="900"></a>
+<a href="https://github.com/HomeSignalLab/qolsys-ha-protection"><img src="https://raw.githubusercontent.com/HomeSignalLab/qolsys-ha-protection/main/docs/banner.svg" alt="Qolsys + Home Assistant — local control, thoughtfully presented" width="900"></a>
 
 ### 🛡️ Qolsys × Home Assistant
 
@@ -14,7 +14,7 @@ A community how-to for local panel integration, with a portable **Protection** d
 
 🔌 Pair locally &nbsp; · &nbsp; 🚪 Monitor contacts &nbsp; · &nbsp; 🔋 Read real battery telemetry &nbsp; · &nbsp; 🔐 Use native alarm controls
 
-**[Explore the project →](https://github.com/JJFMVD/qolsys-ha-protection)** &nbsp; · &nbsp; **[Read the wiki →](https://github.com/JJFMVD/qolsys-ha-protection/wiki)** &nbsp; · &nbsp; **[Import Protection →](https://github.com/JJFMVD/qolsys-ha-protection/blob/main/docs/DASHBOARD.md)**
+**[Explore the project →](https://github.com/HomeSignalLab/qolsys-ha-protection)** &nbsp; · &nbsp; **[Read the wiki →](https://github.com/HomeSignalLab/qolsys-ha-protection/wiki)** &nbsp; · &nbsp; **[Import Protection →](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md)**
 
 ## 🧭 What matters here
 
