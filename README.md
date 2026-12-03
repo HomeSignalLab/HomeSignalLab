@@ -6,7 +6,7 @@
 
 ## ✨ Featured project
 
-<a href="https://github.com/HomeSignalLab/qolsys-ha-protection"><img src="https://raw.githubusercontent.com/HomeSignalLab/qolsys-ha-protection/main/docs/banner.svg" alt="HomeSignal Lab — independent home automation" width="900"></a>
+<a href="https://github.com/HomeSignalLab/homesignal-protection"><img src="https://raw.githubusercontent.com/HomeSignalLab/homesignal-protection/main/docs/banner.svg" alt="HomeSignal Lab — independent home automation" width="900"></a>
 
 ### 🛡️ Protection for Home Assistant
 
@@ -14,7 +14,7 @@ A community how-to for local panel integration, with a portable **Protection** d
 
 🔌 Pair locally &nbsp; · &nbsp; 🚪 Monitor contacts &nbsp; · &nbsp; 🔋 Read real battery telemetry &nbsp; · &nbsp; 🔐 Use native alarm controls
 
-**[Explore the project →](https://github.com/HomeSignalLab/qolsys-ha-protection)** &nbsp; · &nbsp; **[Read the wiki →](https://github.com/HomeSignalLab/qolsys-ha-protection/wiki)** &nbsp; · &nbsp; **[Import Protection →](https://github.com/HomeSignalLab/qolsys-ha-protection/blob/main/docs/DASHBOARD.md)**
+**[Explore the project →](https://github.com/HomeSignalLab/homesignal-protection)** &nbsp; · &nbsp; **[Read the wiki →](https://github.com/HomeSignalLab/homesignal-protection/wiki)** &nbsp; · &nbsp; **[Import Protection →](https://github.com/HomeSignalLab/homesignal-protection/blob/main/docs/DASHBOARD.md)**
 
 Independent community work; not affiliated with or endorsed by the panel vendor, Home Assistant, or upstream integration authors. Product names identify compatibility only.
 
